@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Northern Virginia Procurement Opportunities | Three|E 60</title>
+    <link>https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp</link>
+    <description>Open Northern Virginia and Stafford bids from eVA.</description>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 21 Dec 2026 18:30:00 +0000</lastBuildDate>
+    <item>
+      <title>Urban Forestry Consulting Services (City of Fairfax)</title>
+      <link>https://mvendor.cgieva.com/Vendor/public/IVDetails.jsp?PageTitle=SO%20Details&amp;rfp_id_lot=132246&amp;rfp_id_round=1</link>
+      <description>Solicitation number: URFP 132246-1. Closing date: 1/12/2027 3:00 PM ET. Buyer: City of Fairfax.</description>
+      <category>City of Fairfax</category>
+      <guid isPermaLink="false">threee60-va-URFP-132246-1</guid>
+      <pubDate>Mon, 21 Dec 2026 18:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Stormwater and Sanitary Sewer Engineering Services (City of Falls Church)</title>
+      <link>https://mvendor.cgieva.com/Vendor/public/IVDetails.jsp?PageTitle=SO%20Details&amp;rfp_id_lot=133282&amp;rfp_id_round=0</link>
+      <description>Solicitation number: RFP 133282. Closing date: 1/28/2027 11:00 AM ET. Buyer: City of Falls Church.</description>
+      <category>City of Falls Church</category>
+      <guid isPermaLink="false">threee60-va-RFP-133282</guid>
+      <pubDate>Mon, 21 Dec 2026 18:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Banking and Treasury, Custodial and Lockbox Services (Loudoun County)</title>
+      <link>https://mvendor.cgieva.com/Vendor/public/IVDetails.jsp?PageTitle=SO%20Details&amp;rfp_id_lot=132324&amp;rfp_id_round=0</link>
+      <description>Solicitation number: RFP 132324. Closing date: 1/20/2027 4:00 PM ET. Buyer: Loudoun County.</description>
+      <category>Loudoun County</category>
+      <guid isPermaLink="false">threee60-va-RFP-132324</guid>
+      <pubDate>Mon, 21 Dec 2026 18:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>West Annandale Volunteer Fire Station (Fairfax County)</title>
+      <link>https://mvendor.cgieva.com/Vendor/public/IVDetails.jsp?PageTitle=SO%20Details&amp;rfp_id_lot=131923&amp;rfp_id_round=2</link>
+      <description>Solicitation number: IFB 131923-2. Closing date: 1/12/2027 2:00 PM ET. Buyer: Fairfax County.</description>
+      <category>Fairfax County</category>
+      <guid isPermaLink="false">threee60-va-IFB-131923-2</guid>
+      <pubDate>Mon, 21 Dec 2026 18:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Unified Communications Replacement (submit via Bonfire) (George Mason University)</title>
+      <link>https://mvendor.cgieva.com/Vendor/public/IVDetails.jsp?PageTitle=SO%20Details&amp;rfp_id_lot=132967&amp;rfp_id_round=0</link>
+      <description>Solicitation number: RFP 132967. Closing date: 1/28/2027 12:00 AM ET. Buyer: George Mason University.</description>
+      <category>George Mason University</category>
+      <guid isPermaLink="false">threee60-va-RFP-132967</guid>
+      <pubDate>Mon, 21 Dec 2026 18:30:00 +0000</pubDate>
+    </item>
+  </channel>
+</rss>

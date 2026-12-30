@@ -1,6 +1,6 @@
 """Build events.xml from events/events.json.
 Rules: drop events that have ended, keep the 5 soonest per category,
-use the event's own image when set, else the category thumbnail."""
+use the organizer logo, else the event image, else the category thumbnail."""
 import json, sys, hashlib
 from datetime import date, datetime, timezone
 from email.utils import format_datetime
@@ -28,7 +28,7 @@ out = ['<?xml version="1.0" encoding="UTF-8"?>',
 for ev in items:
     d = date.fromisoformat(ev["date"])
     title = f"{d.strftime('%b')} {d.day}: {ev['title']}"
-    img = ev.get("image") or f"{BASE}images/events-{ev['category'].lower()}.png"
+    img = ev.get("logo") or ev.get("image") or f"{BASE}images/events-{ev["category"].lower()}.png"
     gid = "threee60-events-" + hashlib.md5((ev["date"] + ev["title"]).encode()).hexdigest()[:12]
     out.append(f'<item><title>{e(title)}</title><link>{e(ev["link"])}</link><guid isPermaLink="false">{gid}</guid>'
                f'<category>{ev["category"]}</category><pubDate>{now}</pubDate>'

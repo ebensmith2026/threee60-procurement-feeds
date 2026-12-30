@@ -26,7 +26,9 @@
    "title": "ACG National Capital WIN New Year Kickoff Networking Luncheon (Tysons, VA)",
    "description": "Tue, Jan 12, 2027, 11:30 AM\u20131:30 PM. Greenberg Traurig, 1750 Tysons Blvd, Suite 1000. Paid. Association for Corporate Growth Women's Impact Network.",
    "link": "https://www.acg.org/national-capital/events/2027-win-new-year-kickoff-networking-luncheon",
-   "image": "https://www.acg.org/sites/default/files/styles/max_650x650/public/2026-10/WIN_Kickoff_sponsors_2026-10-28.png?itok=vdT2DgVK"
+   "image": "https://www.acg.org/sites/default/files/styles/max_650x650/public/2026-10/WIN_Kickoff_sponsors_2026-10-28.png?itok=vdT2DgVK",
+   "logo": "https://www.acg.org/themes/custom/acg/images/acg-logo.svg",
+   "logo_bg": "#ffffff"
   },
   {
    "date": "2027-01-13",
@@ -58,7 +60,9 @@
    "title": "Loudoun Chamber January Business @ Breakfast (Ashburn, VA)",
    "description": "Thu, Jan 14, 2027, 8\u20139:30 AM. Belmont Country Club, 43750 Tournament Pkwy, Ashburn. Structured roundtable networking. $40 members, $60 non-members (early bird).",
    "link": "https://business.loudounchamber.org/events/Details/january-business-breakfast-2000753",
-   "image": ""
+   "image": "",
+   "logo": "https://www.loudounchamber.org/wp-content/uploads/2025/06/LoudounChamberLogo-LinksHorizontal-V1_WHITE2.png",
+   "logo_bg": "#0A2747"
   },
   {
    "date": "2027-01-19",
@@ -75,7 +79,9 @@
    "title": "Northern Virginia Chamber Lobby Day & Viva Virginia (Richmond)",
    "description": "Wed, Jan 20, 2027. Lobby Day 9 AM\u20135 PM, General Assembly Building, 201 N. Ninth St; reception 6\u20138 PM, Hilton Richmond Downtown. Meetings with Virginia legislators on business policy. $75\u2013$100; one free ticket with NVC membership.",
    "link": "https://web.nvcbusiness.org/atlas/events/2027-lobby-day-viva-virginia-14157/details",
-   "image": ""
+   "image": "",
+   "logo": "https://nvcbusiness.org/wp-content/uploads/2025/12/NVC-Logo-2026-Website-Header-with-text-BLUE.png",
+   "logo_bg": "#ffffff"
   },
   {
    "date": "2027-01-28",
@@ -83,7 +89,9 @@
    "title": "MWMCA Business Local Impact Connection Day: MedStar Southern Maryland Hospital Center (Bowie, MD)",
    "description": "Thu, Jan 28, 2027, 8:30 AM\u2013noon. Bowie State University, 14000 Jericho Park Rd, Bowie. MedStar Health, DPR Construction and DCAP present subcontracting opportunities on the $93 million Advanced Critical Care Tower Expansion for general contractors, subcontractors, trades and suppliers. Meet the DPR project team; learn bidding and prequalification. Register by Jan 15.",
    "link": "https://mwmca.org/events/viewEvent/1365",
-   "image": ""
+   "image": "",
+   "logo": "https://mwmca.org/multimedias/logo/alt.png",
+   "logo_bg": "#ffffff"
   },
   {
    "date": "2027-04-07",
@@ -91,7 +99,9 @@
    "title": "2027 Washington, D.C. Small Business Expo",
    "description": "Wed, Apr 7, 2027, 9:30 AM\u20135 PM. Charles E. Smith Center, 600 22nd St NW. Free. Workshops, panels, exhibitors and networking.",
    "link": "https://www.thesmallbusinessexpo.com/city/washington-dc/",
-   "image": "https://www.thesmallbusinessexpo.com/media/Generic-CItyScape-FB-Horizontal-1200x630-1.png"
+   "image": "https://www.thesmallbusinessexpo.com/media/Generic-CItyScape-FB-Horizontal-1200x630-1.png",
+   "logo": "https://www.thesmallbusinessexpo.com/media/SBE-e1619721718217.jpg",
+   "logo_bg": "#ffffff"
   }
  ]
 }
